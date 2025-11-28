@@ -1,0 +1,252 @@
+<!DOCTYPE html>
+<html lang="ru-RU">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="stylesheet" href="/web/css/style.css" />
+    <link rel="stylesheet" href="/web/css/results_style.css" />
+    <title>F1</title>
+  </head>
+  <body>
+    <nav class="menu">
+      <a href="profile.html">
+        <img src="img/logoF1.png" alt="Логотип Формулы 1" class="logo" />
+      </a>
+      <input type="checkbox" id="burger__toggle" class="burger__checkbox" />
+      <label for="burger__toggle" class="burger__menu">
+        <img src="img/burger.png" alt="Меню" class="burger__icon" />
+      </label>
+
+      <ul class="menu__nav">
+        <li><a href="index.html" class="menu__button">Главная</a></li>
+        <li><a href="results.html" class="menu__button">Результаты</a></li>
+        <li><a href="teams.html" class="menu__button">Команды</a></li>
+        <li><a href="about.html" class="menu__button">О нас</a></li>
+        <li><a href="auth.html" class="menu__button">Профиль</a></li>
+      </ul>
+    </nav>
+    <div class="color_results_back">
+      <div class="italy_results">
+        <h1 class="main__text">2025 Гран-при Италия Монца</h1>
+        <div class="medals">
+          <div class="norris_result">
+            <img
+              src="/web/img/norrisMedal.png"
+              alt="medal_norris"
+              class="medal_norris"
+            />
+            <div class="medal__name">Ландо Норрис</div>
+            <div class="medal__results">+19.207</div>
+            <div class="medal__name">Пит-1 Очки 18</div>
+          </div>
+          <div class="max_result">
+            <img
+              src="/web/img/maxMedal.png"
+              alt="medal_max"
+              class="medal_max"
+            />
+            <div class="medal__name">Макс Ферстаппен</div>
+            <div class="medal__results">1:13:24.325</div>
+            <div class="medal__name">Пит-1 Очки 25</div>
+          </div>
+          <div class="oscar_result">
+            <img
+              src="/web/img/PiastriMedal.png"
+              alt="MedalNorris"
+              class="medal_oscar"
+            />
+            <div class="medal__name">Оскар Пиастри</div>
+            <div class="medal__results">+21.351</div>
+            <div class="medal__name">Пит-1 Очки 15</div>
+          </div>
+        </div>
+      </div>
+
+      <div class="div_table_results">
+        <table class="table_results">
+          <tr>
+            <td>4</td>
+            <td>Шарль Леклер</td>
+            <td>Ferrari</td>
+            <td>+25.624s</td>
+            <td>1пит</td>
+            <td>12 очков</td>
+          </tr>
+          <tr>
+            <td>5</td>
+            <td>Джордж Рассел</td>
+            <td>Mercedes</td>
+            <td>+32.881s</td>
+            <td>1пит</td>
+            <td>10 очков</td>
+          </tr>
+          <tr>
+            <td>6</td>
+            <td>Льюис Хэмилтон</td>
+            <td>Ferrari</td>
+            <td>+37.624s</td>
+            <td>1пит</td>
+            <td>8 очков</td>
+          </tr>
+          <tr>
+            <td>7</td>
+            <td>Александр Албон</td>
+            <td>Williams</td>
+            <td>+50.537s</td>
+            <td>1пит</td>
+            <td>6 очков</td>
+          </tr>
+          <tr>
+            <td>8</td>
+            <td>Габриэль Бортолетто</td>
+            <td>Sauber</td>
+            <td>+58.484s</td>
+            <td>1пит</td>
+            <td>4 очкa</td>
+          </tr>
+          <tr>
+            <td>9</td>
+            <td>Кими Антонелли</td>
+            <td>Mercedes</td>
+            <td>+59.762s</td>
+            <td>1пит</td>
+            <td>2 очкa</td>
+          </tr>
+          <tr>
+            <td>10</td>
+            <td>Исак Хаджар</td>
+            <td>Racing Bulls</td>
+            <td>+63.891s</td>
+            <td>1пит</td>
+            <td>1 очко</td>
+          </tr>
+        </table>
+      </div>
+      <div class="div_comment">
+        <h2 class="main__text">Комментарии к гонке</h2>
+        <form action="comment.php" method="post">
+          <div class="comment_block">
+            <label for="text" class="input-label"></label>
+            <textarea
+              rows="5"
+              cols="63"
+              type="text"
+              id="new_comment"
+              class="comment_italy"
+              placeholder="Оставьте свой комментарий о гонке..."
+              maxlength="1000"
+              minlength="3"
+              required
+            ></textarea>
+          </div>
+          <button type="submit" class="button_comment">💬 Опубликовать</button>
+        </form>
+
+        <div class="other_comments">
+          <div class="comment_item">
+            <div class="comment_header">
+              <span class="comment_name">Гонщик_Фан</span>
+              <span class="comment_date">Сегодня в 19:30</span>
+            </div>
+            <div class="comment_content">
+              <p class="comment_text">
+                Невероятная борьба Норриса и Ферстаппена в первом секторе! Жаль,
+                что Ландо не смог удержаться.🛞
+              </p>
+              <button type="-" class="answer_button">Ответить</button>
+            </div>
+          </div>
+          <div class="comment_item">
+            <div class="comment_header">
+              <span class="comment_name">феррариТоп</span>
+              <span class="comment_date">Сегодня в 15:00</span>
+            </div>
+            <div class="comment_content">
+              <p class="comment_text">
+                Фантастическая работа команды Ferrari! Оба гонщика в очках,
+                особенно радует прогресс по сравнению с прошлыми гонками. Forza
+                Ferrari! 🏎️❤️
+              </p>
+              <button type="-" class="answer_button">Ответить</button>
+            </div>
+          </div>
+          <div class="comment_item">
+            <div class="comment_header">
+              <span class="comment_name">Московский-Драйвер</span>
+              <span class="comment_date">Сегодня в 22:31</span>
+            </div>
+            <div class="comment_content">
+              <p class="comment_text">
+                Столько эмоций получил за эту гонку, на одном дыхании смотрел.
+                Жду когда получу права и тоже в ф1 пойду, а то ферари без меня
+                не спраляются XDDDD🤫💪
+              </p>
+              <button type="-" class="answer_button">Ответить</button>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div class="assess_italy">
+        <div class="main_assess">
+          <h2 class="assess-title">Оценить гонку</h2>
+          <div class="rating-container">
+            <div class="stars-rating">
+              <span id="star5" class="star"
+                >★<span id="star4" class="star"
+                  >★<span id="star3" class="star"
+                    >★<span id="star2" class="star"
+                      >★<span id="star1" class="star">★</span></span
+                    ></span
+                  ></span
+                ></span
+              >
+            </div>
+            <p class="average_score">Средняя оценка 4.2 из 5 (142 оценки)</p>
+            <button type="-" class="assess_button">Отправить</button>
+          </div>
+        </div>
+      </div>
+    </div>
+    <div class="footer">
+      <img src="img/footer.png" alt="footer" class="footer__image" />
+      <div class="footer__contacts">
+        <h3 class="contacts__title">Контакты:</h3>
+        <div class="contact__item">
+          <img src="img/Message_light.png" alt="Email" class="contact__img" />
+          <p class="contact__text">info@f1rus.com</p>
+        </div>
+        <div class="contact__item">
+          <img
+            src="img/Phone_light@2x.png"
+            alt="Phone"
+            class="contact__img contact__img--phone"
+          />
+          <p class="contact__text">+f1 921-xxx-xxxx</p>
+        </div>
+      </div>
+
+      <nav class="footer__nav">
+        <ul class="footer__menu">
+          <li><a href="index.html" class="footer__link">Главная</a></li>
+          <li><a href="results.html" class="footer__link">Результаты</a></li>
+          <li><a href="teams.html" class="footer__link">Команды</a></li>
+          <li><a href="about.html" class="footer__link">О нас</a></li>
+          <li><a href="register.html" class="footer__link">Профиль</a></li>
+        </ul>
+      </nav>
+      <div class="footer__logo">
+        <a href="index.html">
+          <img
+            src="/web/img/logoF1.png"
+            alt="Formula 1"
+            class="footer__logo-image"
+          />
+        </a>
+      </div>
+      <div class="footer__date">
+        <span class="footer__date-text">2025</span>
+      </div>
+    </div>
+  </body>
+</html>

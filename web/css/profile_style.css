@@ -1,0 +1,151 @@
+.footer {
+  background: #cecece;
+}
+
+* {
+  font-family: "Play-Regular";
+  color: #ffffff;
+}
+
+.main-container {
+  position: relative;
+  margin-top: 100px;
+}
+
+.background_profile {
+  position: fixed;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  z-index: -1;
+}
+
+.main_zone {
+  display: flex;
+  justify-content: center;
+  align-items: flex-start;
+  gap: 80px;
+  padding: 50px 20px;
+}
+
+.left_block,
+.right_block {
+  width: 500px;
+  background-color: #363636aa;
+  padding: 30px;
+}
+
+.center_block {
+  text-align: center;
+}
+
+.main_name_left {
+  font-family: "RubikMonoOne-Regular";
+  font-size: 35px;
+  margin-bottom: 15px;
+}
+
+.country {
+  font-size: 30px;
+  margin-bottom: 20px;
+}
+
+.description_block {
+  border-left: 4px solid #ffffff;
+  padding: 20px;
+  margin-bottom: 25px;
+}
+
+.description_text {
+  color: white;
+  font-size: 30px;
+}
+
+.my_likes {
+  margin-top: 30px;
+}
+
+.my_like_name {
+  display: flex;
+  align-items: center;
+  justify-content: left;
+  gap: 30px;
+}
+.favorite {
+  font-size: 30px;
+  margin-bottom: 20px;
+}
+
+.three_block_favorite {
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+  margin-bottom: 25px;
+}
+
+.preference_block {
+  display: flex;
+  align-items: center;
+  gap: 15px;
+  background: rgba(255, 255, 255, 0.256);
+  padding: 15px;
+  border: 5px solid white;
+}
+
+.preference_image {
+  width: 100px;
+  height: 100px;
+  background: #ffffff;
+}
+
+.preference_content {
+  flex: 1;
+  text-align: center;
+}
+
+.preference_title {
+  font-family: "Play-Regular";
+  font-size: 45px;
+  margin-bottom: 5px;
+  align-items: center;
+}
+
+.preference_description {
+  font-size: 25px;
+  color: #cccccc;
+}
+
+.profile_button {
+  height: 70px;
+  width: 250px;
+  background: #a7051a;
+  color: white;
+  border: none;
+  padding: 12px 30px;
+  font-size: 16px;
+  cursor: pointer;
+  font-size: 25px;
+}
+.profile_button:hover {
+  background: #636363;
+}
+.profile_button:active {
+  background: #141414;
+}
+
+.main_name_right {
+  font-family: "RubikMonoOne-Regular";
+  font-size: 35px;
+  margin-bottom: 15px;
+}
+
+.text_in_block {
+  font-weight: bold;
+  font-size: 24px;
+  margin-bottom: 5px;
+}
+
+.category_in_block {
+  font-size: 18px;
+  color: #cccccc;
+}
