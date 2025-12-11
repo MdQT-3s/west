@@ -18,10 +18,10 @@
       <a href="profile.html">
         <img src="img/logoF1.png" alt="Логотип Формулы 1" class="logo" />
       </a>
-      
-      <input type="checkbox" id="burger__toggle" class="burger__checkbox">
+
+      <input type="checkbox" id="burger__toggle" class="burger__checkbox" />
       <label for="burger__toggle" class="burger__menu">
-        <img src="img/burger.png" alt="Меню" class="burger__icon">
+        <img src="img/burger.png" alt="Меню" class="burger__icon" />
       </label>
 
       <ul class="menu__nav">
@@ -29,11 +29,15 @@
         <li><a href="results.html" class="menu__button">Результаты</a></li>
         <li><a href="teams.html" class="menu__button">Команды</a></li>
         <li><a href="about.html" class="menu__button">О нас</a></li>
-        <li><a href="auth.html" class="menu__button">Профиль</a></li>
+        <li><a href="auth.html" class="menu__button">Войти</a></li>
       </ul>
     </nav>
 
-    <div id="teamsCarousel" class="carousel slide teams-carousel" data-bs-ride="carousel">
+    <div
+      id="teamsCarousel"
+      class="carousel slide teams-carousel"
+      data-bs-ride="carousel"
+    >
       <div class="carousel-indicators">
         <button
           type="button"
@@ -60,6 +64,12 @@
           data-bs-target="#teamsCarousel"
           data-bs-slide-to="3"
           aria-label="Slide 4"
+        ></button>
+        <button
+          type="button"
+          data-bs-target="#teamsCarousel"
+          data-bs-slide-to="4"
+          aria-label="Slide 5"
         ></button>
       </div>
 
@@ -90,32 +100,40 @@
 
             <div class="team__drivers-container">
               <div class="driver-card">
-                <h2 class="driver-card__name">Джордж<br />Расселл</h2>
-                <div class="driver-card__number">#63</div>
-                <img
-                  src="/web/img/teams_img/rus.png"
-                  alt="Джордж Расселл"
-                  class="driver-card__image"
-                />
-                <p class="driver-card__info">
-                  15.02.1998 Великобритания<br />Лучшее достижение:<br />
-                  4-е место (2022)
-                </p>
+                <div class="driver-card__content">
+                  <div class="driver-card__number">#63</div>
+                  <h2 class="driver-card__name">Джордж<br />Расселл</h2>
+                  <div class="driver-card__image-container">
+                    <img
+                      src="/web/img/teams_img/rus.png"
+                      alt="Джордж Расселл"
+                      class="driver-card__image"
+                    />
+                  </div>
+                  <p class="driver-card__info">
+                    15.02.1998 Великобритания<br />Лучшее достижение:<br />
+                    4-е место (2022)
+                  </p>
+                </div>
               </div>
             </div>
 
             <div class="team__drivers-container">
               <div class="driver-card">
-                <h2 class="driver-card__name">Андреа Кими<br />Антонелли</h2>
-                <div class="driver-card__number">#12</div>
-                <img
-                  src="/web/img/teams_img/kimi.png"
-                  alt="Кими Антонелли"
-                  class="driver-card__image"
-                />
-                <p class="driver-card__info">
-                  25.08.2006 Италия<br />Дебютант<br />чемпионата
-                </p>
+                <div class="driver-card__content">
+                  <div class="driver-card__number">#12</div>
+                  <h2 class="driver-card__name">Андреа Кими<br />Антонелли</h2>
+                  <div class="driver-card__image-container">
+                    <img
+                      src="/web/img/teams_img/kimi.png"
+                      alt="Кими Антонелли"
+                      class="driver-card__image driver-card__image--kimi"
+                    />
+                  </div>
+                  <p class="driver-card__info">
+                    25.08.2006 Италия<br />Дебютант<br />чемпионата
+                  </p>
+                </div>
               </div>
             </div>
           </div>
@@ -149,33 +167,41 @@
 
             <div class="team__drivers-container">
               <div class="driver-card driver-card--orange">
-                <h2 class="driver-card__name">Ландо<br />Норрис</h2>
-                <div class="driver-card__number">#4</div>
-                <img
-                  src="/web/img/teams_img/norris.png"
-                  alt="Ландо Норрис"
-                  class="driver-card__image driver-card__image--kimi"
-                />
-                <p class="driver-card__info">
-                  13.11.1999 Великобритания<br />Лучшее достижение:<br />2-е
-                  место (2024)
-                </p>
+                <div class="driver-card__content">
+                  <div class="driver-card__number">#4</div>
+                  <h2 class="driver-card__name">Ландо<br />Норрис</h2>
+                  <div class="driver-card__image-container">
+                    <img
+                      src="/web/img/teams_img/norris.png"
+                      alt="Ландо Норрис"
+                      class="driver-card__image"
+                    />
+                  </div>
+                  <p class="driver-card__info">
+                    13.11.1999 Великобритания<br />Лучшее достижение:<br />2-е
+                    место (2024)
+                  </p>
+                </div>
               </div>
             </div>
 
             <div class="team__drivers-container">
               <div class="driver-card driver-card--orange">
-                <h2 class="driver-card__name">Оскар<br />Пиастри</h2>
-                <div class="driver-card__number">#81</div>
-                <img
-                  src="/web/img/teams_img/piastri.png"
-                  alt="Оскар Пиастри"
-                  class="driver-card__image"
-                />
-                <p class="driver-card__info">
-                  06.04.2001 Австралия<br />Лучшее достижение:<br />4-е место
-                  (2024)
-                </p>
+                <div class="driver-card__content">
+                  <div class="driver-card__number">#81</div>
+                  <h2 class="driver-card__name">Оскар<br />Пиастри</h2>
+                  <div class="driver-card__image-container">
+                    <img
+                      src="/web/img/teams_img/piastri.png"
+                      alt="Оскар Пиастри"
+                      class="driver-card__image"
+                    />
+                  </div>
+                  <p class="driver-card__info">
+                    06.04.2001 Австралия<br />Лучшее достижение:<br />4-е место
+                    (2024)
+                  </p>
+                </div>
               </div>
             </div>
           </div>
@@ -207,32 +233,40 @@
 
             <div class="team__drivers-container">
               <div class="driver-card">
-                <h2 class="driver-card__name">Лиам<br />лоусон</h2>
-                <div class="driver-card__number">#30</div>
-                <img
-                  src="/web/img/teams_img/lowson.png"
-                  alt="лиам лоусон"
-                  class="driver-card__image"
-                />
-                <p class="driver-card__info">
-                  12.02.2002 Новая Зеландия<br />Лучшее достижение:<br />5-е
-                  место (2023)
-                </p>
+                <div class="driver-card__content">
+                  <div class="driver-card__number">#30</div>
+                  <h2 class="driver-card__name">Лиам<br />лоусон</h2>
+                  <div class="driver-card__image-container">
+                    <img
+                      src="/web/img/teams_img/lowson.png"
+                      alt="лиам лоусон"
+                      class="driver-card__image"
+                    />
+                  </div>
+                  <p class="driver-card__info">
+                    12.02.2002 Новая Зеландия<br />Лучшее достижение:<br />5-е
+                    место (2023)
+                  </p>
+                </div>
               </div>
             </div>
 
             <div class="team__drivers-container">
               <div class="driver-card">
-                <h2 class="driver-card__name">Айзек<br />ханджар</h2>
-                <div class="driver-card__number">#6</div>
-                <img
-                  src="/web/img/teams_img/hadjar.png"
-                  alt="Оскар Пиастри"
-                  class="driver-card__image"
-                />
-                <p class="driver-card__info">
-                  28.09.2004 Франция<br />Лучшее достижение: Дебютант чемпионата
-                </p>
+                <div class="driver-card__content">
+                  <div class="driver-card__number">#6</div>
+                  <h2 class="driver-card__name">Айзек<br />ханджар</h2>
+                  <div class="driver-card__image-container">
+                    <img
+                      src="/web/img/teams_img/hadjar.png"
+                      alt="Айзек Ханджар"
+                      class="driver-card__image"
+                    />
+                  </div>
+                  <p class="driver-card__info">
+                    28.09.2004 Франция<br />Лучшее достижение: Дебютант чемпионата
+                  </p>
+                </div>
               </div>
             </div>
           </div>
@@ -265,33 +299,104 @@
 
             <div class="team__drivers-container">
               <div class="driver-card">
-                <h2 class="driver-card__name">Макс Ферстаппен</h2>
-                <div class="driver-card__number">#1</div>
+                <div class="driver-card__content">
+                  <div class="driver-card__number">#1</div>
+                  <h2 class="driver-card__name">Макс Ферстаппен</h2>
+                  <div class="driver-card__image-container">
+                    <img
+                      src="/web/img/teams_img/max_photo.png"
+                      alt="макс Ферстаппен"
+                      class="driver-card__image"
+                    />
+                  </div>
+                  <p class="driver-card__info">
+                    30.09.1997 Бельгия<br />Чемпион мира 2021,2022,2023 и 2024
+                    года
+                  </p>
+                </div>
+              </div>
+            </div>
+
+            <div class="team__drivers-container">
+              <div class="driver-card">
+                <div class="driver-card__content">
+                  <div class="driver-card__number">#22</div>
+                  <h2 class="driver-card__name">Юки<br />Цунода</h2>
+                  <div class="driver-card__image-container">
+                    <img
+                      src="/web/img/teams_img/yuki_photo.png"
+                      alt="Юки Цунода"
+                      class="driver-card__image"
+                    />
+                  </div>
+                  <p class="driver-card__info">
+                    11.05.2000 Япония<br />Лучшее достижение:<br />12-е место
+                    (2024)
+                  </p>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="carousel-item" data-bs-interval="10000">
+          <div class="team team--ferrari">
+            <div class="team__header">
+              <h1 class="team__title">SCUDERIA FERRARI</h1>
+              <p class="team__subtitle">Ferrari - это страсть</p>
+            </div>
+
+            <div class="team__info">
+              <div class="team__logo-container">
                 <img
-                  src="/web/img/teams_img/max_photo.png"
-                  alt="макс Ферстаппен"
-                  class="driver-card__image"
+                  src="/web/img/teams_img/ferrari_logo.png"
+                  alt="Феррари"
+                  class="team__logo"
                 />
-                <p class="driver-card__info">
-                  30.09.1997 Бельгия<br />Чемпион мира 2021,2022,2023 и 2024
-                  года
+              </div>
+
+              <div class="team__description">
+                <p class="team__description-text">
+                  Самая легендарная команда в истории Формулы 1. Символ итальянского гоночного духа и страсти к скорости. Обладает самой преданной армией болельщиков по всему миру.
                 </p>
               </div>
             </div>
 
             <div class="team__drivers-container">
               <div class="driver-card">
-                <h2 class="driver-card__name">Юки<br />Цунода</h2>
-                <div class="driver-card__number">#22</div>
-                <img
-                  src="/web/img/teams_img/yuki_photo.png"
-                  alt="Юки Цунода"
-                  class="driver-card__image"
-                />
-                <p class="driver-card__info">
-                  11.05.2000 Япония<br />Лучшее достижение:<br />12-е место
-                  (2024)
-                </p>
+                <div class="driver-card__content">
+                  <div class="driver-card__number">#16</div>
+                  <h2 class="driver-card__name">Чарльз<br />Леклер</h2>
+                  <div class="driver-card__image-container">
+                    <img
+                      src="/web/img/teams_img/leclerc.png"
+                      alt="Чарльз Леклер"
+                      class="driver-card__image"
+                    />
+                  </div>
+                  <p class="driver-card__info">
+                    16.10.1997 Монако<br />Лучшее достижение:<br />2-е место (2022)
+                  </p>
+                </div>
+              </div>
+            </div>
+
+            <div class="team__drivers-container">
+              <div class="driver-card">
+                <div class="driver-card__content">
+                  <div class="driver-card__number">#44</div>
+                  <h2 class="driver-card__name">Льюис<br />Хэмилтон</h2>
+                  <div class="driver-card__image-container">
+                    <img
+                      src="/web/img/teams_img/hamilton.png"
+                      alt="Льюис Хэмилтон"
+                      class="driver-card__image"
+                    />
+                  </div>
+                  <p class="driver-card__info">
+                    07.01.1985 Великобритания<br />чемпион мира<br />2008, 2014-2020
+                  </p>
+                </div>
               </div>
             </div>
           </div>
@@ -347,7 +452,11 @@
       </nav>
       <div class="footer__logo">
         <a href="index.html">
-          <img src="/web/img/logoF1.png" alt="Formula 1" class="footer__logo-image" />
+          <img
+            src="/web/img/logoF1.png"
+            alt="Formula 1"
+            class="footer__logo-image"
+          />
         </a>
       </div>
       <div class="footer__date">

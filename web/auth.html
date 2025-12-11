@@ -5,7 +5,7 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <link rel="stylesheet" href="/web/css/style.css" />
     <link rel="stylesheet" href="/web/css/style_reg_auth.css" />
-    <title>F1</title>
+    <title>F1 - Вход</title>
   </head>
   <body>
     <nav class="menu">
@@ -23,7 +23,7 @@
         <li><a href="results.html" class="menu__button">Результаты</a></li>
         <li><a href="teams.html" class="menu__button">Команды</a></li>
         <li><a href="about.html" class="menu__button">О нас</a></li>
-        <li><a href="auth.html" class="menu__button">Профиль</a></li>
+        <li><a href="auth.html" class="menu__button">Войти</a></li>
       </ul>
     </nav>
 
@@ -33,64 +33,65 @@
         alt="background"
         class="background_auth_reg"
       />
-      <form action="reg_auth.php" method="post">
+      <form action="#" method="post">
         <section class="login-section" id="login-section_register">
-          <div class="login_center">
-            <div class="login-container">
-              <div class="login-form">
-                <h2 class="login-title">Вход в аккаунт</h2>
-                <div class="input-group">
-                  <label for="username" class="input-label">Логин</label>
-                  <input
-                    type="text"
-                    id="username"
-                    name="username"
-                    class="login-input"
-                    placeholder="Введите ваш логин"
-                    maxlength="20"
-                    minlength="5"
-                    required
-                  />
-                </div>
+          <div class="login-container">
+            <div class="login-form">
+              <h2 class="login-title">Вход в аккаунт</h2>
+              
+              <div class="input-group">
+                <label for="username" class="input-label">Логин</label>
+                <input
+                  type="text"
+                  id="username"
+                  name="username"
+                  class="login-input"
+                  placeholder="Введите ваш логин"
+                  maxlength="20"
+                  minlength="5"
+                />
+                <div class="error-message" id="username-error"></div>
+              </div>
 
-                <div class="input-group">
-                  <label for="password" class="input-label">Пароль</label>
-                  <input
-                    type="password"
-                    id="password"
-                    name="password"
-                    class="login-input"
-                    placeholder="Введите ваш пароль"
-                    maxlength="20"
-                    minlength="5"
-                    required
-                  />
-                </div>
+              <div class="input-group">
+                <label for="password" class="input-label">Пароль</label>
+                <input
+                  type="password"
+                  id="password"
+                  name="password"
+                  class="login-input"
+                  placeholder="Введите ваш пароль"
+                  maxlength="20"
+                  minlength="5"
+                />
+                <div class="error-message" id="password-error"></div>
+              </div>
 
-                <div class="remember-me">
-                  <input
-                    type="checkbox"
-                    id="remember"
-                    name="remember"
-                    class="remember-checkbox"
-                  />
-                  <label for="remember" class="remember-label"
-                    >Запомнить меня</label
-                  >
-                </div>
+              <div class="remember-me">
+                <input
+                  type="checkbox"
+                  id="remember"
+                  name="remember"
+                  class="remember-checkbox"
+                />
+                <label for="remember" class="remember-label"
+                  >Запомнить меня</label
+                >
+              </div>
 
-                <button type="submit" class="login-button">Войти</button>
+              <button type="submit" class="login-button" id="login-button">Войти в систему</button>
 
-                <div class="first-time">
-                  <a href="register.html" class="register-link"
-                    >Впервые в Ф1?</a
-                  >
-                </div>
+              <div class="first-time">
+                <p class="first-time-text">Впервые в Ф1?</p>
+                <a href="register.html" class="register-link"
+                  >Зарегистрироваться</a
+                >
               </div>
             </div>
           </div>
         </section>
       </form>
     </main>
+    <script src="/web/js/validation_auth.js"></script>
   </body>
 </html>
